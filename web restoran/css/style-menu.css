@@ -1,0 +1,60 @@
+*, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    padding:0;
+    margin: auto;
+    background-color: #fff8dc;
+}
+a {
+    text-decoration: none;
+}
+h1 {
+    font-size: 16px;
+    color: darkolivegreen;
+}
+h2 {
+    font-size: 14px;
+    line-height: 20px;
+}
+h3 {
+    font-size: 13px;
+}
+h4 {
+    font-size: 12px;
+}
+p, li {
+    font-size: 12px;
+}
+p {
+    text-indent: 12px;
+}
+h2,h3,h4,h5.h6,p,li {
+    color: rgb(48, 60, 27)
+}
+
+/*  Header  */
+header {
+    padding-top: 8px;
+    border-bottom: 2px dashed darkgreen;
+    padding-bottom: 24px;
+}
+.logo  {
+    text-align: center;
+}
+header h1 {
+    text-align: center;
+    font-size: 16px;
+}
+header h1 img {
+    height: 16px;
+}
+header p {
+    font-size: 12px;
+}

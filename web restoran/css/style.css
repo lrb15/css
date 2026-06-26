@@ -1,0 +1,164 @@
+*, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    padding:0;
+    margin: auto;
+    background-color: #e7ffe7;
+}
+a {
+    text-decoration: none;
+}
+h1 {
+    font-size: 16px;
+    color: darkolivegreen;
+}
+h2 {
+    font-size: 14px;
+    line-height: 20px;
+}
+h3 {
+    font-size: 13px;
+}
+h4 {
+    font-size: 12px;
+}
+p, li {
+    font-size: 12px;
+}
+p {
+    text-indent: 12px;
+}
+h2,h3,h4,h5.h6,p,li {
+    color: rgb(48, 60, 27)
+}
+
+/*  Header  */
+header {
+    padding-top: 8px;
+    border-bottom: 2px dashed darkgreen;
+    padding-bottom: 24px;
+}
+.logo  {
+    text-align: center;
+}
+header h1 {
+    text-align: center;
+    font-size: 16px;
+}
+header h1 img {
+    height: 16px;
+}
+header p {
+    font-size: 12px;
+}
+
+/* Navigasi */
+nav {
+    border-bottom: 2px dashed darkgreen;
+    margin-bottom: 16px;
+}
+.nav-bar {
+    display: flex;
+}
+.nav-bar li {
+    display: inline-block;
+    flex: 1;
+    text-align: center;
+}
+.nav-bar li a {
+    display: inline-block;
+    width: 100%;
+    padding: 8px;
+    font-weight: bold;
+    font-size: 12px;
+}
+.nav-bar li a:link, .nav-bar li a:visited {
+    color: olive;
+}
+.nav-bar li a:hover {
+    color: yellowgreen;
+}
+
+/* Mains */
+article {
+    display: flex;
+    flex-wrap: wrap;
+    overflow: hidden;
+    margin-bottom: 128px;
+}
+section {
+    padding: 8px 8px 16px 8px;
+    display: block;;
+    width: 100%;
+    float: left;
+}
+#tentang p:first-child {
+    text-indent: 8px;
+}
+#tentang p:last-child {
+    color:  green;
+    font-weight: bold;
+}
+#tentang img {
+    display: block;
+    margin: 8px auto;
+    border: 2px groove olivedrab;
+}
+section ul li {
+    list-style-position: inside;
+}
+
+/* Footer */
+footer {
+    padding-top: 12px;
+    border-top: 1px dashed olivedrab;
+    width: 100%;
+    line-height: 16px;
+}
+.copyright {
+    margin: 4px auto;
+    padding: 4px;
+    border-top: 1px solid grey;
+    text-align: center;
+    color: darkgrey;
+}
+
+
+
+@media (min-width: 1000px) {
+    body {
+        background-color: unset;
+    }
+    .container {
+        width: 800px;
+    }
+}
+
+@media (min-width: 600px) {
+    body {
+        background-color: unset;
+    }
+    .container {
+        box-shadow: 0 0 10px darkolivegreen;
+        border-left: 4px outset #e7ffe7;
+        border-right: 4px outset #e7ffe7;
+    }
+    .nav-bar {
+        width: 600px;
+        margin:  0 auto;
+    }
+    section:first-child {
+        flex: 2;
+        border-right: 1px dashed darkgreen;
+    }
+    section:last-child {
+        flex: 1;
+    }
+}
